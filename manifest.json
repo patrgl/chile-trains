@@ -1,0 +1,18 @@
+{
+  "id": "chile-trains",
+  "name": "Chile Trains",
+  "version": "1.0.0",
+  "description": "Chilean metro, commuter and regional trains.",
+  "author": { "name": "patrgl" },
+  "main": "index.js",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/patrgl/chile-trains"
+  },
+  "keywords": ["subway-builder", "mod", "chile"],
+  "subwayBuilderVersion": ">=1.8.0",
+  "dependencies": {
+    "subway-builder": ">=1.8.0"
+  }
+}
