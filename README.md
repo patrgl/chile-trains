@@ -1,3 +1,5 @@
+This mod adds many different trains and tracks used throughout Chile. A lot are compatible with each other in order to replicate real life service patterns, so you can use the table below as a reference of what can be used with what.
+
 <h1>Trains</h1>
 | Name | Compatible track(s) | Max speed | Available car config(s) | Notes |
 |---|---|---|---|---|
